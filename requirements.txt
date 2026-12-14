@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+pytest
+ipykernel      # para abrir notebooks/replicacion.ipynb en VS Code
+stim           # solo para stim_version/
+pymatching     # solo para stim_version/

@@ -1,0 +1,4 @@
+Coloca aquí los dos entregables que se exportan desde Claude:
+  - informe.pdf          (informe final: exportar el documento a PDF; revisar que tenga 6 a 8 páginas)
+  - presentacion.pdf     (presentación de 10 min: exportar las diapositivas a PDF o PPTX)
+Antes de exportar, reemplaza [Nombre del estudiante] por tu nombre.
